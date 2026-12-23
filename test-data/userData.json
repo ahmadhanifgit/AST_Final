@@ -1,0 +1,14 @@
+{
+  "name": "Test Student",
+  "birthDay": "10",
+  "birthMonth": "5",
+  "birthYear": "2000",
+  "firstName": "Test",
+  "lastName": "Student",
+  "address": "1 Test Street",
+  "country": "Canada",
+  "state": "Test State",
+  "city": "Test City",
+  "zipcode": "00000",
+  "mobileNumber": "0000000000"
+}

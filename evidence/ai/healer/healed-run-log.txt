@@ -1,0 +1,47 @@
+
+> ahmad-hanif-ast-final@1.0.0 test:ai:healer
+> playwright test --grep @healer --project=chromium --reporter=list,blob --output=C:/WINDOWS/TEMP/claude/s/185790665145/scratchpad/out-heal
+
+
+Running 1 test using 1 worker
+
+  x  1 [chromium] › tests\ai\healer\login-locator.spec.js:8:1 › AI-HEAL-001: Login locator healing @ai @healer (17.3s)
+  ok 2 [chromium] › tests\ai\healer\login-locator.spec.js:8:1 › AI-HEAL-001: Login locator healing @ai @healer (retry #1) (10.7s)
+
+
+  1) [chromium] › tests\ai\healer\login-locator.spec.js:8:1 › AI-HEAL-001: Login locator healing @ai @healer 
+
+    Error: page.goto: net::ERR_CONNECTION_RESET at https://automationexercise.com/login
+    Call log:
+      - navigating to "https://automationexercise.com/login", waiting until "domcontentloaded"
+
+
+       8 | test('AI-HEAL-001: Login locator healing', { tag: ['@ai', '@healer'] }, async ({ page }) => {
+       9 |   await blockAds(page);
+    > 10 |   await page.goto('/login', { waitUntil: 'domcontentloaded' });
+         |              ^
+      11 |
+      12 |   const loginEmail = page.locator('[data-qa="login-email"]');
+      13 |   await loginEmail.fill('student@example.com', { timeout: 10000 });
+        at D:\Downloads\AhmadHanifASTFinal\tests\ai\healer\login-locator.spec.js:10:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 flaky
+    [chromium] › tests\ai\healer\login-locator.spec.js:8:1 › AI-HEAL-001: Login locator healing @ai @healer 

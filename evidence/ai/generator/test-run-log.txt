@@ -1,0 +1,55 @@
+
+Running 5 tests using 1 worker
+
+  ok 1 [chromium] › tests\ai\generated\add-to-cart.spec.js:8:3 › Add product to cart › AI-GEN-005: Add a product to the cart @ai @generated @comparison (5.3s)
+  ok 2 [chromium] › tests\ai\generated\homepage-visibility.spec.js:8:3 › Homepage verification › AI-GEN-001: Verify homepage visibility @ai @generated (5.7s)
+  ok 3 [chromium] › tests\ai\generated\invalid-login.spec.js:8:3 › Invalid login › AI-GEN-002: Verify invalid login @ai @generated @comparison (5.6s)
+  ok 4 [chromium] › tests\ai\generated\product-details.spec.js:8:3 › Product details › AI-GEN-004: Verify product details @ai @generated (4.9s)
+  x  5 [chromium] › tests\ai\generated\product-search.spec.js:8:3 › Product search › AI-GEN-003: Search for a product @ai @generated @comparison (15.7s)
+  ok 6 [chromium] › tests\ai\generated\product-search.spec.js:8:3 › Product search › AI-GEN-003: Search for a product @ai @generated @comparison (retry #1) (15.4s)
+
+
+  1) [chromium] › tests\ai\generated\product-search.spec.js:8:3 › Product search › AI-GEN-003: Search for a product @ai @generated @comparison 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\?search=Blue%20Top$/
+    Received string:  "https://automationexercise.com/products"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        23 × locator resolved to <html lang="en">…</html>
+           - unexpected value "https://automationexercise.com/products"
+
+
+      20 |
+      21 |     // 3. Check the search results
+    > 22 |     await expect(page).toHaveURL(/\?search=Blue%20Top$/);
+         |                        ^
+      23 |     await expect(page.getByRole('heading', { name: 'Searched Products' })).toBeVisible();
+      24 |     await expect(page.locator('.features_items .productinfo p')).toHaveText(['Blue Top']);
+      25 |   });
+        at D:\Downloads\AhmadHanifASTFinal\tests\ai\generated\product-search.spec.js:22:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-gen\ai-generated-product-searc-8c5c0-EN-003-Search-for-a-product-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-gen\ai-generated-product-searc-8c5c0-EN-003-Search-for-a-product-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-gen\ai-generated-product-searc-8c5c0-EN-003-Search-for-a-product-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-gen\ai-generated-product-searc-8c5c0-EN-003-Search-for-a-product-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\out-gen\ai-generated-product-searc-8c5c0-EN-003-Search-for-a-product-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 flaky
+    [chromium] › tests\ai\generated\product-search.spec.js:8:3 › Product search › AI-GEN-003: Search for a product @ai @generated @comparison 
+  4 passed (55.3s)

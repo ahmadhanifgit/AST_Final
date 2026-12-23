@@ -1,0 +1,38 @@
+# Installed packages
+node_modules/
+
+# Files created by Playwright runs
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.playwright-mcp/
+
+# Private values (.env.example has no real values, so it is kept)
+.env
+.env.*
+!.env.example
+
+# Saved login sessions (cookies and tokens)
+playwright/.auth/
+.auth/
+storageState*.json
+
+# Keys and certificates
+*.pem
+*.key
+
+# Personal editor settings
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Cache, logs and system files
+.cache/
+*.tmp
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Trace files contain session cookies, so they stay on this computer only
+evidence/**/*.zip

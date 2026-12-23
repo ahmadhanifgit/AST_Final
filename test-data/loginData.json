@@ -1,0 +1,42 @@
+[
+  {
+    "id": "AUTH-003-1",
+    "title": "valid email with incorrect password",
+    "useRegisteredEmail": true,
+    "email": "",
+    "password": "wrong-password",
+    "invalidField": "none"
+  },
+  {
+    "id": "UI-004 / AUTH-003-2",
+    "title": "unregistered email with password",
+    "useRegisteredEmail": false,
+    "email": "not.registered.ast.student.7391@example.com",
+    "password": "any-password",
+    "invalidField": "none"
+  },
+  {
+    "id": "AUTH-003-3",
+    "title": "invalid email format",
+    "useRegisteredEmail": false,
+    "email": "not-an-email",
+    "password": "any-password",
+    "invalidField": "email"
+  },
+  {
+    "id": "AUTH-003-4",
+    "title": "empty email",
+    "useRegisteredEmail": false,
+    "email": "",
+    "password": "any-password",
+    "invalidField": "email"
+  },
+  {
+    "id": "AUTH-003-5",
+    "title": "empty password",
+    "useRegisteredEmail": true,
+    "email": "",
+    "password": "",
+    "invalidField": "password"
+  }
+]

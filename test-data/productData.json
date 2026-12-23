@@ -1,0 +1,14 @@
+{
+  "searches": [
+    { "id": "UI-005-1", "keyword": "Dress", "expectedCount": 9, "firstProduct": "Sleeveless Dress", "tags": ["@regression"] },
+    { "id": "UI-005-2", "keyword": "Top", "expectedCount": 14, "firstProduct": "Blue Top", "tags": ["@regression"] },
+    { "id": "UI-005-3 / CB-003", "keyword": "Jeans", "expectedCount": 3, "firstProduct": "Soft Stretch Jeans", "tags": ["@regression", "@crossbrowser"] },
+    { "id": "UI-005-4", "keyword": "NoSuchProduct12345", "expectedCount": 0, "firstProduct": "", "tags": ["@regression"] }
+  ],
+  "quantities": [
+    { "id": "UI-009-1", "quantity": "1", "expectedTotal": "Rs. 500" },
+    { "id": "UI-009-2", "quantity": "2", "expectedTotal": "Rs. 1000" },
+    { "id": "UI-009-3", "quantity": "3", "expectedTotal": "Rs. 1500" },
+    { "id": "UI-009-4", "quantity": "5", "expectedTotal": "Rs. 2500" }
+  ]
+}

@@ -1,0 +1,24 @@
+diff --git a/evidence/ai/healer/original-failing-script.js b/evidence/ai/healer/healed-script.js
+index 3b987ab..1ee5f70 100644
+--- a/evidence/ai/healer/original-failing-script.js
++++ b/evidence/ai/healer/healed-script.js
+@@ -1,5 +1,7 @@
+ // CONTROLLED HEALING DEMONSTRATION. This is not a website defect.
+-// The locator '#incorrect-email-locator' is wrong on purpose.
++// The test originally used '#incorrect-email-locator', which was wrong on purpose.
++// Healed: it now uses the login form's data-qa="login-email" attribute. The
++// placeholder "Email Address" alone would also match the signup email field.
+ const { test, expect } = require('@playwright/test');
+ const { blockAds } = require('../../../utils/blockAds');
+ 
+@@ -7,7 +9,8 @@ test('AI-HEAL-001: Login locator healing', { tag: ['@ai', '@healer'] }, async ({
+   await blockAds(page);
+   await page.goto('/login', { waitUntil: 'domcontentloaded' });
+ 
+-  await page.locator('#incorrect-email-locator').fill('student@example.com', { timeout: 10000 });
++  const loginEmail = page.locator('[data-qa="login-email"]');
++  await loginEmail.fill('student@example.com', { timeout: 10000 });
+ 
+-  await expect(page.locator('#incorrect-email-locator')).toHaveValue('student@example.com');
++  await expect(loginEmail).toHaveValue('student@example.com');
+ });

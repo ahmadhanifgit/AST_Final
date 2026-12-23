@@ -1,0 +1,7 @@
+ 🎭 Using project "chromium" as a primary project
+ 🌱 tests\seed.spec.ts [2m- default environment seed file[22m
+ 🤖 .claude\agents\playwright-test-generator.md [2m- agent definition[22m
+ 🤖 .claude\agents\playwright-test-healer.md [2m- agent definition[22m
+ 🤖 .claude\agents\playwright-test-planner.md [2m- agent definition[22m
+ 🔧 .mcp.json [2m- mcp configuration[22m
+ ✅ Done.

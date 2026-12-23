@@ -1,0 +1,42 @@
+
+Running 1 test using 1 worker
+
+  x  1 [chromium] › tests\ai\healer\login-locator.spec.js:6:1 › AI-HEAL-001: Login locator healing @ai @healer (31.8s)
+
+
+  1) [chromium] › tests\ai\healer\login-locator.spec.js:6:1 › AI-HEAL-001: Login locator healing @ai @healer 
+
+    TimeoutError: locator.fill: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for locator('#incorrect-email-locator')
+
+
+       8 |   await page.goto('/login', { waitUntil: 'domcontentloaded' });
+       9 |
+    > 10 |   await page.locator('#incorrect-email-locator').fill('student@example.com', { timeout: 10000 });
+         |                                                  ^
+      11 |
+      12 |   await expect(page.locator('#incorrect-email-locator')).toHaveValue('student@example.com');
+      13 | });
+        at D:\Downloads\AhmadHanifASTFinal\tests\ai\healer\login-locator.spec.js:10:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace C:\WINDOWS\TEMP\claude\s\185790665145\scratchpad\heal\ai-healer-login-locator-AI-HEAL-001-Login-locator-healing-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\ai\healer\login-locator.spec.js:6:1 › AI-HEAL-001: Login locator healing @ai @healer 

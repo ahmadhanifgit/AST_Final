@@ -1,0 +1,44 @@
+{
+  "name": "ahmad-hanif-ast-final",
+  "version": "1.0.0",
+  "description": "Playwright test automation project for automationexercise.com",
+  "main": "playwright.config.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "setup": "npm install && playwright install chromium firefox webkit",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "test:regression": "playwright test --grep @regression",
+    "test:ui": "playwright test --ui",
+    "test:auth": "playwright test --grep AUTH-",
+    "test:api": "playwright test --grep @api",
+    "test:network": "playwright test tests/ui/network.spec.js",
+    "test:mock": "playwright test --grep @mock",
+    "test:visual": "playwright test tests/visual --project=chromium",
+    "test:visual:update": "playwright test tests/visual --project=chromium --update-snapshots",
+    "test:crossbrowser": "playwright test --grep @crossbrowser",
+    "test:responsive": "playwright test tests/responsive --project=chromium",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:ui-tests": "playwright test tests/ui",
+    "test:codegen": "playwright codegen https://automationexercise.com/",
+    "test:video": "playwright test --config=playwright.video.config.js --project=chromium",
+    "test:trace": "playwright test --grep UI-007 --project=chromium --trace on --output=test-results/trace-demo",
+    "test:ai": "playwright test --grep @ai --project=chromium",
+    "test:ai:generated": "playwright test --grep @generated --project=chromium",
+    "test:ai:healer": "playwright test --grep @healer --project=chromium",
+    "test:ai:comparison": "playwright test --grep @comparison --project=chromium"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
